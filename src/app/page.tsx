@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { PageTransition } from "@/components/motion/page-transition";
 import { HeroSection } from "@/components/home/hero-section";
-import { StatsBar } from "@/components/home/stats-bar";
 import { NowTerminal } from "@/components/home/now-terminal";
 import { TechTicker } from "@/components/home/tech-ticker";
 import { SelectedWork } from "@/components/home/selected-work";
@@ -22,7 +21,6 @@ export default function HomePage() {
   return (
     <PageTransition>
       <HeroSection />
-      <StatsBar />
       <NowTerminal />
       <TechTicker />
       <SelectedWork />

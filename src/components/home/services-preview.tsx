@@ -5,16 +5,20 @@ import { SurfaceCard } from "@/components/ui/surface-card";
 import { IconBadge } from "@/components/ui/icon-badge";
 import {
   AiChipIcon,
+  FrontendIcon,
   FullStackIcon,
-  PerformanceIcon,
+  SurveillanceIcon,
+  TeamLeadIcon,
   Web3Icon,
 } from "@/components/ui/icons";
 
 const serviceIcons = {
   "01": FullStackIcon,
   "02": AiChipIcon,
-  "03": PerformanceIcon,
+  "03": SurveillanceIcon,
   "04": Web3Icon,
+  "05": TeamLeadIcon,
+  "06": FrontendIcon,
 } as const;
 
 export function ServicesPreview() {
@@ -56,6 +60,16 @@ export function ServicesPreview() {
                 <p className="text-[15px] leading-[1.65] text-[var(--text-body)]">
                   {service.description}
                 </p>
+                {service.platforms ? (
+                  <p className="pt-1 font-mono-label">
+                    {service.platforms.join(" · ")}
+                  </p>
+                ) : null}
+                {service.stack ? (
+                  <p className="text-[13px] leading-[1.55] text-[var(--text-muted)]">
+                    {service.stack}
+                  </p>
+                ) : null}
               </SurfaceCard>
             </StaggerItem>
           );

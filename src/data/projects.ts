@@ -37,42 +37,21 @@ export interface CaseStudy {
 export const selectedWorkProjects: ProjectCardItem[] = [
   {
     number: "01",
-    category: "GOVERNMENT · AI · TEAM LEAD",
-    title: "AI Road Surveillance & Vehicle Analytics (Community Police Karachi)",
+    category: "GOVERNMENT · AI",
+    title: "CPK Vehicle Detector",
     description:
-      "AI-powered real-time road surveillance for Community Police Karachi, Government of Pakistan. Designed to process feeds from up to 2,500 road cameras. I lead the 7-person engineering team and built the full ML pipeline end to end.",
-    tags: ["Real-time AI", "Computer Vision", "Team Lead", "2,500 cameras"],
+      "Real-time vehicle detection for Community Police Karachi, designed for feeds from up to 2,500 cameras. I led the 7-person engineering team and built the ML pipeline end to end.",
+    tags: ["Computer vision", "Team lead", "Up to 2,500 cameras"],
     slug: "safe-city-ai",
-    featured: true,
-    spanFull: true,
   },
   {
     number: "02",
     category: "GOVERNMENT OPERATIONS",
-    title: "Legal Case Management for Sindh Education Department",
+    title: "Legal Dashboard",
     description:
-      "Full-stack internal tool used by department staff to manage legal cases and documents, with JWT role-based access control.",
+      "Internal case and document management for Sindh Education Department staff, with JWT role-based access control.",
     tags: ["Next.js", "Node.js", "MongoDB", "JWT RBAC"],
     slug: "sindh-education-legal",
-    spanFull: true,
-  },
-  {
-    number: "03",
-    category: "PRIVATE CLIENT",
-    title: "Laboratory Management System",
-    description:
-      "Online receipts and report generation with SQL-based data management.",
-    tags: ["Next.js", "SQL"],
-    slug: "laboratory-management-system",
-  },
-  {
-    number: "04",
-    category: "AUTOMATION",
-    title: "AI Pipelines for Lead Generation",
-    description:
-      "Automation and web solutions that helped clients raise lead inquiry rates, deployed via CI/CD on Vercel.",
-    tags: ["AI", "TypeScript", "Vercel"],
-    slug: "ai-pipelines",
   },
 ];
 
@@ -80,7 +59,7 @@ export const allProjects: ProjectCardItem[] = [
   {
     number: "01",
     category: "GOVERNMENT · AI",
-    title: "AI Road Surveillance & Vehicle Analytics (Community Police Karachi)",
+    title: "CPK Vehicle Detector",
     description:
       "Real-time AI monitoring for Community Police Karachi, Government of Pakistan. Team lead of 7-person team. Designed for 2,500 cameras.",
     tags: ["Real-time AI", "Team Lead", "Computer Vision"],

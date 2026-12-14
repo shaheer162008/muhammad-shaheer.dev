@@ -87,7 +87,7 @@ export function SiteHeader() {
           aria-expanded={mobileOpen}
           aria-controls="mobile-nav-drawer"
           aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
-          className="inline-flex h-12 w-12 items-center justify-center rounded-full border border-[var(--border-strong)] bg-[var(--surface)] text-[var(--text)] transition-colors hover:border-[var(--accent)] md:hidden"
+          className="inline-flex h-12 w-12 items-center justify-center bg-transparent text-[var(--text)] transition-colors hover:text-[var(--accent)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)] md:hidden"
         >
           {mobileOpen ? (
             <CloseIcon className="h-5 w-5" />

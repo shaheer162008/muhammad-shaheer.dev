@@ -35,7 +35,7 @@ export function CredentialsSection() {
           className="group flex flex-col gap-3.5 sm:p-9"
         >
           <div className="flex items-center justify-between gap-4">
-            <p className="font-mono-label">{googleAI.period} · GOOGLE · COURSERA</p>
+            <p className="font-mono-label">{googleAI.title}</p>
             <IconBadge>
               <CertificateIcon className="h-5 w-5" />
             </IconBadge>

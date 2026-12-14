@@ -3,76 +3,90 @@ export interface ServiceItem {
   title: string;
   description: string;
   stack?: string;
+  platforms?: string[];
 }
 
 export const homeServices: ServiceItem[] = [
   {
     number: "01",
-    title: "Full-stack products",
+    title: "AI web apps",
     description:
-      "TypeScript and Next.js apps with dependable Node.js backends and role-aware workflows.",
+      "Web apps built with Next.js, TypeScript and Node.js, with AI features where they help. Examples include internal tools, dashboards, portals and case management systems.",
   },
   {
     number: "02",
-    title: "AI agents and models",
+    title: "AI agents & chatbots",
     description:
-      "AI agents, local models, fine-tuning and chatbot integrations tied to real business outcomes, for SMBs and enterprises.",
+      "LLM-based chatbots and agentic workflows for repetitive work like answering questions and sorting requests.",
+    stack: "LangChain · LangGraph · CrewAI",
   },
   {
     number: "03",
-    title: "Performance and SEO",
+    title: "Computer vision",
     description:
-      "Speed tuning, technical SEO, testing and CI/CD that keep products fast after launch.",
+      "Systems that turn camera video into data on a live dashboard, such as reading number plates and vehicle details.",
   },
   {
     number: "04",
-    title: "Blockchain and Web3",
+    title: "Web3 / smart contracts (EVM)",
     description:
-      "Web3 products and integrations, backed by my training at Saylani IT.",
+      "Smart contract development, testing and deployment on EVM chains.",
+  },
+  {
+    number: "05",
+    title: "Government & business systems",
+    description:
+      "Secure web systems for departments and companies. I built one for the Sindh Education Department.",
+  },
+  {
+    number: "06",
+    title: "Mobile app development (iOS & Android)",
+    description:
+      "Mobile apps with React Native, for both iOS and Android.",
+    platforms: ["Android", "iOS"],
   },
 ];
 
 export const pageServices: ServiceItem[] = [
   {
     number: "01",
-    title: "Full-stack products",
+    title: "AI web apps",
     description:
-      "TypeScript and Next.js apps with dependable Node.js backends and role-aware workflows.",
-    stack: "Next.js · Node.js · MongoDB · PostgreSQL",
+      "Web apps built with Next.js, TypeScript and Node.js, with AI features where they help. Examples include internal tools, dashboards, portals and case management systems.",
+    stack: "Next.js · TypeScript · Node.js",
   },
   {
     number: "02",
-    title: "AI agents and models",
+    title: "AI agents & chatbots",
     description:
-      "AI agents, local models, fine-tuning and chatbot integrations tied to real business outcomes.",
-    stack: "Agentic AI · Google AI Studio · Fine-tuning",
+      "LLM-based chatbots and agentic workflows for repetitive work like answering questions and sorting requests.",
+    stack: "LangChain · LangGraph · CrewAI",
   },
   {
     number: "03",
-    title: "Performance and SEO",
+    title: "Computer vision",
     description:
-      "Speed tuning, technical SEO, testing and CI/CD. Client sites went from Lighthouse 58 to 91.",
-    stack: "Lighthouse · Jest · GitHub Actions",
+      "Systems that turn camera video into data on a live dashboard, such as reading number plates and vehicle details.",
   },
   {
     number: "04",
-    title: "Blockchain and Web3",
+    title: "Web3 / smart contracts (EVM)",
     description:
-      "Web3 products and integrations, backed by Saylani IT training.",
-    stack: "Blockchain · Web3",
+      "Smart contract development, testing and deployment on EVM chains.",
+    stack: "EVM chains · Smart contract testing",
   },
   {
     number: "05",
-    title: "Team leadership",
+    title: "Government & business systems",
     description:
-      "Leading engineers on delivery, standards and architecture for large systems.",
-    stack: "Safe City AI · Git conventions · Code review",
+      "Secure web systems for departments and companies. I built one for the Sindh Education Department.",
+    stack: "Department and business portals",
   },
   {
     number: "06",
-    title: "Engagement",
+    title: "Mobile app development (iOS & Android)",
     description:
-      "[ADD: contract, full-time or project-based, rates, timezone overlap]",
-    stack: "[ADD: how a project starts]",
+      "Mobile apps with React Native, for both iOS and Android.",
+    platforms: ["Android", "iOS"],
   },
 ];

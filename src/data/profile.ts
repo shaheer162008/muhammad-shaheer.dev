@@ -3,12 +3,14 @@
 
 export const identity = {
   name: "Muhammad Shaheer",
-  location: "Karachi, Sindh, Pakistan",
+  location: "Karachi, Pakistan (remote friendly)",
   linkedin: "https://www.linkedin.com/in/muhammad-shaheer-yousuf",
   github: "https://github.com/shaheer162008",
-  status: "Open to remote full-stack / AI / blockchain roles and freelance or contract work.",
-  headline: "I build AI-powered web apps & automation for businesses and government | Full Stack Developer | AI/ML Team Lead | Blockchain (EVM)",
+  status: "Open to remote roles and freelance work.",
+  headline: "I build AI-powered web apps & automation for businesses and government | AI & Full Stack Developer | Blockchain (EVM)",
   shortValueLine: "Full-stack engineer who builds AI-powered products end to end, from web apps to computer-vision systems, and now writes smart contracts on EVM chains.",
+  yearsOfExperience: "3+ years building production software",
+  primarySectors: ["Government", "Enterprise", "Startups"],
 } as const;
 
 export const experience = [
@@ -28,7 +30,7 @@ export const experience = [
   {
     period: "Jan 2025 – Present",
     company: "Syntrix Solutions",
-    role: "Partner & Full Stack Developer",
+    role: "Partner, AI & Full Stack Developer",
     type: "Part-time",
     location: "Karachi, hybrid",
     bullets: [
@@ -41,7 +43,7 @@ export const experience = [
   {
     period: "Jan 2023 – Present",
     company: "Freelance",
-    role: "Full Stack Developer",
+    role: "AI & Full Stack Developer",
     type: "Freelance",
     location: "Karachi, remote",
     bullets: [
@@ -59,17 +61,6 @@ export const experience = [
     bullets: [
       "Full-stack web development for the company, including building its website.",
     ],
-  },
-  {
-    period: "Present (part-time, alongside roles above)",
-    company: "Startups led by Najam Saeed",
-    role: "Part-time contributor",
-    type: "Part-time",
-    location: "Karachi",
-    bullets: [
-      "Currently contribute part-time to startups led by Najam Saeed, Agentic AI & Voice AI Engineer and founder, Karachi.",
-    ],
-    najamUrl: "https://www.najam.pk",
   },
 ] as const;
 
@@ -102,21 +93,11 @@ export const certifications = {
     details: "MERN stack, LangChain, LangGraph, CrewAI, and hands-on AI projects.",
   },
   googleAI: {
-    title: "Google AI Certificate (Coursera)",
-    period: "Nov 2026",
+    title: "Google AI Professional Certificate (Google / Coursera), Nov 2026",
     credentialId: "9HSPFLOWP2PT",
-    courses: [
-      { name: "AI Fundamentals", credentialId: "R2KPE0TM7E99" },
-      { name: "AI for Brainstorming and Planning", credentialId: "7RB9R7AHBBOS" },
-      { name: "AI for Research and Insights", credentialId: "IMZU380OU6D6" },
-      { name: "AI for Writing and Communicating", credentialId: "U2WAXGRN9OHA" },
-      { name: "AI for Content Creation", credentialId: "I4COX1MR1Z3J" },
-      { name: "AI for Data Analysis", credentialId: "PEI6SCV2ZV7S" },
-      { name: "AI for App Building", credentialId: "4ADG6DM459YJ" },
-      { name: "AI for App Deployment", credentialId: "CQ6BP61JDOHS" },
-    ],
     verifyUrl: "https://www.coursera.org/account/accomplishments/professional-cert/9HSPFLOWP2PT",
     courseVerifyBase: "https://www.coursera.org/account/accomplishments/records/",
+    googleSkillsBadges: "single entry: https://www.skills.google/public_profiles/52d03775-bd30-437d-9042-bb5926e9868c",
   },
   googleCloud: [
     { title: "Build a Website on Google Cloud", issued: "Nov 2026", id: "29676194" },
@@ -136,7 +117,7 @@ export const skills = {
   cloud: ["Google Cloud Platform (hands-on)", "AWS and Azure (working knowledge)"],
   aiMl: ["agentic AI", "LangChain", "LangGraph", "CrewAI", "prompt engineering", "chatbot integration", "ML pipelines", "model fine-tuning"],
   computerVision: ["real-time vehicle detection", "number plate recognition", "vehicle attribute classification"],
-  blockchain: ["Solidity smart contracts", "EVM chains"],
+  blockchain: ["smart contract development", "Web3", "EVM chains"],
 } as const;
 
 export const contactLinks = {

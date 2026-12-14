@@ -162,6 +162,18 @@ export const layoutSpecs: SpecRow[] = [
 
 export const motionSpecs: SpecRow[] = [
   {
+    label: "HERO BACKGROUND",
+    value: "Subtle full-bleed image at 15% opacity with fade-to-transparent gradient at bottom. Dark/lime palette preserved.",
+  },
+  {
+    label: "HERO TYPEWRITER",
+    value: "Three sentences type and erase character-by-character in fixed-height lines. Pauses on hover, focus, hidden tab, and reduced motion. Screen readers get one static sentence.",
+  },
+  {
+    label: "HERO ENTRANCE",
+    value: "Badge/location → headline → paragraph + buttons → stats. Stat values stagger-fade on first load; 3+ and 2 count up once. Numeric highlights use the single lime accent; reduced motion is respected.",
+  },
+  {
     label: "CARD HOVER",
     value: "translateY(-4px), border #B6FF3B, shadow 0 14px 44px rgba(182,255,59,.12), 250ms",
   },

@@ -4,21 +4,7 @@ import { StaggerGroup, StaggerItem } from "@/components/motion/reveal";
 import { SectionHeader } from "@/components/ui/section-header";
 import { SurfaceCard } from "@/components/ui/surface-card";
 import { Tag } from "@/components/ui/tag";
-import { IconBadge } from "@/components/ui/icon-badge";
-import {
-  ArrowUpRightIcon,
-  LabIcon,
-  LegalIcon,
-  PipelineIcon,
-  SurveillanceIcon,
-} from "@/components/ui/icons";
-
-const projectIcons = {
-  "01": SurveillanceIcon,
-  "02": LegalIcon,
-  "03": LabIcon,
-  "04": PipelineIcon,
-} as const;
+import { ArrowUpRightIcon } from "@/components/ui/icons";
 
 export function SelectedWork() {
   return (
@@ -29,62 +15,54 @@ export function SelectedWork() {
       <SectionHeader
         label="SELECTED WORK"
         title="Proof over promises."
-        action={{ label: "All projects", href: "/projects" }}
+        action={{ label: "View all projects", href: "/projects" }}
       />
 
-      <StaggerGroup className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2">
+      <StaggerGroup className="mt-10 grid grid-cols-1 gap-5">
         {selectedWorkProjects.map((project) => {
           const href = project.slug ? `/projects/${project.slug}` : "/projects";
-          const ProjectIcon =
-            projectIcons[project.number as keyof typeof projectIcons] ??
-            PipelineIcon;
 
           return (
-            <StaggerItem
-              key={project.number}
-              className={project.spanFull ? "md:col-span-2" : ""}
-            >
+            <StaggerItem key={project.slug ?? project.number}>
               <Link
                 href={href}
                 className="group block h-full rounded-[20px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--accent)]"
               >
                 <SurfaceCard
-                  variant={project.featured ? "featured" : "default"}
-                  padding={project.featured ? "lg" : "md"}
-                  className="flex h-full flex-col justify-between gap-5"
+                  padding="md"
+                  className="grid h-full gap-7 md:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] md:items-center md:gap-9"
                 >
-                  <div className="space-y-3.5">
-                    <div className="flex items-center justify-between gap-4">
-                      <div className="flex items-center gap-3">
-                        <IconBadge>
-                          <ProjectIcon className="h-5 w-5" />
-                        </IconBadge>
-                        <p className="font-mono-label">
-                          {project.number} · {project.category}
-                        </p>
-                      </div>
-                      <ArrowUpRightIcon className="h-5 w-5 shrink-0 text-[var(--text-muted)] transition-all duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[var(--accent)]" />
-                    </div>
-
-                    <h3
-                      className={`font-display font-semibold leading-[1.15] tracking-[-0.02em] text-[var(--text)] ${
-                        project.spanFull
-                          ? "text-[26px] sm:text-[32px]"
-                          : "text-[24px] sm:text-[26px]"
-                      }`}
-                    >
-                      {project.title}
-                    </h3>
-
-                    <p className="max-w-[720px] text-[15px] sm:text-[16px] leading-[1.65] text-[var(--text-body)]">
-                      {project.description}
-                    </p>
+                  <div
+                    role="img"
+                    aria-label={`${project.title} media slot`}
+                    className="flex aspect-video items-center justify-center rounded-[14px] border border-dashed border-[var(--border-strong)] bg-[var(--surface-deep)]"
+                  >
+                    <span className="text-[13px] text-[var(--text-muted)]">
+                      Media slot
+                    </span>
                   </div>
 
-                  <div className="flex flex-wrap gap-2 pt-1">
-                    {project.tags.map((tag) => (
-                      <Tag key={tag}>{tag}</Tag>
-                    ))}
+                  <div className="flex min-w-0 flex-col gap-5">
+                    <div className="space-y-3.5">
+                      <div className="flex items-center justify-between gap-4">
+                        <p className="font-mono-label">{project.category}</p>
+                        <ArrowUpRightIcon className="h-5 w-5 shrink-0 text-[var(--text-muted)] transition-all duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[var(--accent)]" />
+                      </div>
+
+                      <h3 className="font-display text-[24px] font-semibold leading-[1.15] tracking-[-0.02em] text-[var(--text)] sm:text-[30px]">
+                        {project.title}
+                      </h3>
+
+                      <p className="text-[15px] leading-[1.65] text-[var(--text-body)]">
+                        {project.description}
+                      </p>
+                    </div>
+
+                    <div className="flex flex-wrap gap-2">
+                      {project.tags.map((tag) => (
+                        <Tag key={tag}>{tag}</Tag>
+                      ))}
+                    </div>
                   </div>
                 </SurfaceCard>
               </Link>

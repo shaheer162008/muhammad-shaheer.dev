@@ -7,7 +7,7 @@ import { ServicesCta } from "@/components/services/services-cta";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Full-stack products, AI agents and models, performance and SEO, Web3, and engineering leadership from prototype to production.",
+    "AI web apps, AI agents and chatbots, computer vision, EVM smart contracts, government and business systems, and React Native mobile apps.",
 };
 
 export default function ServicesPage() {

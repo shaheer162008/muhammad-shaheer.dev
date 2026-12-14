@@ -46,16 +46,6 @@ export function ExperienceList() {
                   {bullet}
                 </p>
               ))}
-              {("najamUrl" in item) && item.najamUrl && (
-                <a
-                  href={item.najamUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-[14px] text-[var(--accent)] hover:underline"
-                >
-                  <span>Najam Saeed →</span>
-                </a>
-              )}
             </div>
           </motion.article>
         ))}

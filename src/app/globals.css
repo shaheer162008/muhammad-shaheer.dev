@@ -156,6 +156,27 @@ body {
   animation: pulse-ring 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
 }
 
+.typewriter-caret {
+  display: inline-block;
+  width: 0.08em;
+  height: 0.95em;
+  margin-left: 2px;
+  vertical-align: bottom;
+  background-color: var(--accent);
+  animation: typewriter-caret-blink 1s steps(1) infinite;
+}
+
+@keyframes typewriter-caret-blink {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  51%,
+  100% {
+    opacity: 0;
+  }
+}
+
 /* Nav link 2px accent underline growing 0 -> 100% in 250ms */
 .nav-link-underline {
   position: relative;
@@ -263,14 +284,16 @@ body {
   }
   .ticker-track,
   .animate-pulse-ring,
-  .animate-blink-cursor {
-    animation: none !important;
-  }
+  .animate-blink-cursor,
   .ds-card,
   .ds-btn,
   .ds-tag,
   .nav-link-underline::after,
   .faq-plus {
     transition: none !important;
+  }
+  .typewriter-caret {
+    animation: none !important;
+    opacity: 0;
   }
 }

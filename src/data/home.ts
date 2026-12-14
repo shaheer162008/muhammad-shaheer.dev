@@ -1,54 +1,55 @@
 import { identity, experience, certifications, skills } from "./profile";
 
+export interface RotatingSentence {
+  lines: [string, string, string];
+}
+
+export const rotatingSentences: RotatingSentence[] = [
+  { lines: ["Building", "AI-powered", "products."] },
+  { lines: ["Automating", "manual work", "with AI."] },
+  { lines: ["Writing smart", "contracts on", "EVM chains."] },
+];
+
 export const heroData = {
-  badge: "OPEN TO REMOTE ROLES & FREELANCE · KARACHI, PK",
-  headlineBefore: "I build AI-powered web apps & automation for ",
-  headlineAccent: "businesses and government",
-  lead: identity.shortValueLine,
+  badge: "Open to remote roles and freelance",
+  location: identity.location,
+  headlineLines: ["Building", "AI-powered", "products."],
+  lead: "I build web apps and AI automation for businesses and government, from computer-vision systems to smart contracts on EVM chains.",
   primaryCta: { label: "Start a project", href: "/contact" },
   secondaryCta: { label: "See my work", href: "/projects" },
 } as const;
 
-export type HeroStat =
-  | {
-      id: string;
-      kind: "counter";
-      value: number;
-      suffix: string;
-      accent: boolean;
-      label: string;
-    }
-  | {
-      id: string;
-      kind: "range";
-      from: number;
-      to: number;
-      accent: boolean;
-      label: string;
-    }
-  | {
-      id: string;
-      kind: "text";
-      lines: [string, string];
-      accent: boolean;
-      label: string;
-    };
+export interface HeroStat {
+  id: string;
+  value: string;
+  label: string;
+  detail: string;
+}
 
 export const heroStats: HeroStat[] = [
   {
     id: "years",
-    kind: "counter",
-    value: 3,
-    suffix: "+",
-    accent: false,
-    label: "Years building production software",
+    value: "3+",
+    label: "Years of experience",
+    detail: "AI & full-stack development",
   },
   {
-    id: "scale",
-    kind: "text",
-    lines: ["Gov +", "Enterprise"],
-    accent: false,
-    label: "Public sector, startups and enterprise-level systems",
+    id: "government",
+    value: "2",
+    label: "Government systems",
+    detail: "Police & education",
+  },
+  {
+    id: "leadership",
+    value: "Team lead",
+    label: "AI systems",
+    detail: "Also Partner at Syntrix Solutions",
+  },
+  {
+    id: "certifications",
+    value: "Google + PIAIC",
+    label: "AI credentials",
+    detail: "Google AI & PIAIC Agentic AI",
   },
 ];
 
